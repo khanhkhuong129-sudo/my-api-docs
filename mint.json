@@ -1,0 +1,52 @@
+{
+  "name": "Flash API",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#7C3AED",
+    "light": "#A78BFA",
+    "dark": "#6D28D9"
+  },
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "welcome"
+      ]
+    },
+    {
+      "group": "Priceboard",
+      "pages": [
+        "priceboard/get-symbol-latest-data",
+        "priceboard/get-symbol-matching-data",
+        "priceboard/get-symbol-statics-data",
+        "priceboard/get-all-stocks",
+        "priceboard/get-candlestick-data"
+      ]
+    },
+    {
+      "group": "Authentication",
+      "pages": [
+        "authentication/underlying",
+        "authentication/derivative"
+      ]
+    },
+    {
+      "group": "Trading",
+      "pages": [
+        "trading/underlying",
+        "trading/derivative",
+        "trading/order-history"
+      ]
+    },
+    {
+      "group": "Support",
+      "pages": [
+        "faqs"
+      ]
+    }
+  ]
+}
